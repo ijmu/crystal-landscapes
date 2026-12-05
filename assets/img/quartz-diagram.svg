@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Quartz crystal diagram">
+<rect width="800" height="600" fill="#f4efe2"/>
+<g stroke="#3d4a42" stroke-width="4" fill="#dce8dd">
+<polygon points="400,60 470,150 470,430 330,430 330,150"/>
+<polygon points="400,60 470,150 400,180 330,150" fill="#eef3ea"/>
+<polygon points="330,150 400,180 400,430 330,430" fill="#cfe0d2"/>
+<polygon points="470,150 400,180 400,430 470,430" fill="#b9d2c0"/>
+</g>
+<g stroke="#3d4a42" stroke-width="3" fill="#e7ddc8">
+<polygon points="215,300 260,360 260,480 170,480 170,360"/>
+<polygon points="585,300 630,360 630,480 540,480 540,360"/>
+</g>
+<text x="400" y="545" text-anchor="middle" font-family="Georgia,serif" font-size="26" fill="#3d4a42">Quartz — hexagonal prism, SiO&#8322;</text>
+</svg>
