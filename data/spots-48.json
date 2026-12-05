@@ -1,0 +1,290 @@
+[
+ {
+  "slug": "zhangjiajie",
+  "name": "Zhangjiajie",
+  "region": "Hunan",
+  "live": true
+ },
+ {
+  "slug": "li-river",
+  "name": "Li River, Guilin",
+  "region": "Guangxi",
+  "live": true
+ },
+ {
+  "slug": "yuanyang-terraces",
+  "name": "Yuanyang Terraces",
+  "region": "Yunnan",
+  "live": true
+ },
+ {
+  "slug": "yalong-bay",
+  "name": "Yalong Bay, Sanya",
+  "region": "Hainan",
+  "live": true
+ },
+ {
+  "slug": "wild-elephant-valley",
+  "name": "Wild Elephant Valley",
+  "region": "Yunnan",
+  "live": true
+ },
+ {
+  "slug": "huangshan",
+  "name": "Huangshan (Yellow Mountain)",
+  "region": "Anhui",
+  "live": false
+ },
+ {
+  "slug": "jiuzhaigou",
+  "name": "Jiuzhaigou Valley",
+  "region": "Sichuan",
+  "live": false
+ },
+ {
+  "slug": "west-lake",
+  "name": "West Lake, Hangzhou",
+  "region": "Zhejiang",
+  "live": false
+ },
+ {
+  "slug": "great-wall-mutianyu",
+  "name": "Great Wall at Mutianyu",
+  "region": "Beijing",
+  "live": false
+ },
+ {
+  "slug": "terracotta-army",
+  "name": "Terracotta Army, Xi'an",
+  "region": "Shaanxi",
+  "live": false
+ },
+ {
+  "slug": "mogao-caves",
+  "name": "Mogao Caves, Dunhuang",
+  "region": "Gansu",
+  "live": false
+ },
+ {
+  "slug": "potala-palace",
+  "name": "Potala Palace, Lhasa",
+  "region": "Tibet",
+  "live": false
+ },
+ {
+  "slug": "tiger-leaping-gorge",
+  "name": "Tiger Leaping Gorge",
+  "region": "Yunnan",
+  "live": false
+ },
+ {
+  "slug": "jade-dragon-snow-mountain",
+  "name": "Jade Dragon Snow Mountain",
+  "region": "Yunnan",
+  "live": false
+ },
+ {
+  "slug": "erhai-lake",
+  "name": "Erhai Lake, Dali",
+  "region": "Yunnan",
+  "live": false
+ },
+ {
+  "slug": "lijiang-old-town",
+  "name": "Lijiang Old Town",
+  "region": "Yunnan",
+  "live": false
+ },
+ {
+  "slug": "fenghuang",
+  "name": "Fenghuang Ancient Town",
+  "region": "Hunan",
+  "live": false
+ },
+ {
+  "slug": "wuyuan",
+  "name": "Wuyuan Villages",
+  "region": "Jiangxi",
+  "live": false
+ },
+ {
+  "slug": "mount-tai",
+  "name": "Mount Tai",
+  "region": "Shandong",
+  "live": false
+ },
+ {
+  "slug": "mount-hua",
+  "name": "Mount Hua",
+  "region": "Shaanxi",
+  "live": false
+ },
+ {
+  "slug": "mount-emei",
+  "name": "Mount Emei",
+  "region": "Sichuan",
+  "live": false
+ },
+ {
+  "slug": "leshan-giant-buddha",
+  "name": "Leshan Giant Buddha",
+  "region": "Sichuan",
+  "live": false
+ },
+ {
+  "slug": "zhangye-danxia",
+  "name": "Zhangye Danxia",
+  "region": "Gansu",
+  "live": false
+ },
+ {
+  "slug": "crescent-lake",
+  "name": "Crescent Lake, Dunhuang",
+  "region": "Gansu",
+  "live": false
+ },
+ {
+  "slug": "qinghai-lake",
+  "name": "Qinghai Lake",
+  "region": "Qinghai",
+  "live": false
+ },
+ {
+  "slug": "chaka-salt-lake",
+  "name": "Chaka Salt Lake",
+  "region": "Qinghai",
+  "live": false
+ },
+ {
+  "slug": "kanas-lake",
+  "name": "Kanas Lake",
+  "region": "Xinjiang",
+  "live": false
+ },
+ {
+  "slug": "sayram-lake",
+  "name": "Sayram Lake",
+  "region": "Xinjiang",
+  "live": false
+ },
+ {
+  "slug": "hulunbuir",
+  "name": "Hulunbuir Grassland",
+  "region": "Inner Mongolia",
+  "live": false
+ },
+ {
+  "slug": "changbai-mountain",
+  "name": "Changbai Mountain",
+  "region": "Jilin",
+  "live": false
+ },
+ {
+  "slug": "harbin-ice-festival",
+  "name": "Harbin Ice Festival",
+  "region": "Heilongjiang",
+  "live": false
+ },
+ {
+  "slug": "snow-town",
+  "name": "China Snow Town",
+  "region": "Heilongjiang",
+  "live": false
+ },
+ {
+  "slug": "wuzhen",
+  "name": "Wuzhen Water Town",
+  "region": "Zhejiang",
+  "live": false
+ },
+ {
+  "slug": "suzhou-gardens",
+  "name": "Suzhou Classical Gardens",
+  "region": "Jiangsu",
+  "live": false
+ },
+ {
+  "slug": "lushan",
+  "name": "Lushan",
+  "region": "Jiangxi",
+  "live": false
+ },
+ {
+  "slug": "wudang-mountains",
+  "name": "Wudang Mountains",
+  "region": "Hubei",
+  "live": false
+ },
+ {
+  "slug": "sanqingshan",
+  "name": "Sanqingshan",
+  "region": "Jiangxi",
+  "live": false
+ },
+ {
+  "slug": "longji-terraces",
+  "name": "Longji Rice Terraces",
+  "region": "Guangxi",
+  "live": false
+ },
+ {
+  "slug": "detian-waterfall",
+  "name": "Detian Waterfall",
+  "region": "Guangxi",
+  "live": false
+ },
+ {
+  "slug": "huangguoshu-waterfall",
+  "name": "Huangguoshu Waterfall",
+  "region": "Guizhou",
+  "live": false
+ },
+ {
+  "slug": "libo-xiaoqikong",
+  "name": "Libo Xiaoqikong",
+  "region": "Guizhou",
+  "live": false
+ },
+ {
+  "slug": "fanjingshan",
+  "name": "Fanjingshan",
+  "region": "Guizhou",
+  "live": false
+ },
+ {
+  "slug": "wulong-karst",
+  "name": "Wulong Karst",
+  "region": "Chongqing",
+  "live": false
+ },
+ {
+  "slug": "xishuangbanna-botanical",
+  "name": "Xishuangbanna Tropical Botanical Garden",
+  "region": "Yunnan",
+  "live": false
+ },
+ {
+  "slug": "tengchong-volcanic",
+  "name": "Tengchong Volcanic Field",
+  "region": "Yunnan",
+  "live": false
+ },
+ {
+  "slug": "dongchuan-red-land",
+  "name": "Dongchuan Red Land",
+  "region": "Yunnan",
+  "live": false
+ },
+ {
+  "slug": "namtso-lake",
+  "name": "Namtso Lake",
+  "region": "Tibet",
+  "live": false
+ },
+ {
+  "slug": "yarlung-tsangpo",
+  "name": "Yarlung Tsangpo Grand Canyon",
+  "region": "Tibet",
+  "live": false
+ }
+]
