@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ijmu.github.io/crystal-landscapes/sitemap.xml
